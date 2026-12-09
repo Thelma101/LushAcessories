@@ -1,7 +1,14 @@
 import { Metadata } from "next"
 
-import { STORE_NAME } from "@lib/util/site"
-import { PlaceholderNotice, PolicyPage } from "@modules/policies/templates"
+import {
+  CAC_NUMBER,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
+  STORE_ADDRESS,
+  STORE_NAME,
+  WHATSAPP_URL,
+} from "@lib/brand-public"
+import { PolicyPage } from "@modules/policies/templates"
 
 export const dynamic = "force-static"
 export const revalidate = 60
@@ -14,11 +21,41 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <PolicyPage title="Contact">
-      <PlaceholderNotice />
       <p>
-        Questions about an order, shipping or returns? Contact {STORE_NAME}{" "}
-        customer service and include your order number.
+        Questions about an order, sizing, delivery across Nigeria, or bulk
+        gifting? Reach {STORE_NAME} directly and include your order number if
+        applicable.
       </p>
+      <div className="mt-4 space-y-2 text-sm">
+        <p>
+          <strong>WhatsApp:</strong>{" "}
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="underline hover:text-[#C4A574]"
+          >
+            +234 813 486 8503
+          </a>
+        </p>
+        <p>
+          <strong>Instagram:</strong>{" "}
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="underline hover:text-[#C4A574]"
+          >
+            {INSTAGRAM_HANDLE}
+          </a>
+        </p>
+        <p>
+          <strong>Store Address:</strong> {STORE_ADDRESS}
+        </p>
+        <p>
+          <strong>Business Registration:</strong> {CAC_NUMBER}
+        </p>
+      </div>
     </PolicyPage>
   )
 }
