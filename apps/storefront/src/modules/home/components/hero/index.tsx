@@ -1,6 +1,7 @@
 "use client"
 
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
+import StoreLogo from "@modules/common/components/store-logo"
 
 const HERO_IMAGE = "/brand/hero-banner.jpg"
 
@@ -27,14 +28,15 @@ const Hero = () => {
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1440px] flex-col justify-end px-6 pb-16 pt-28 small:px-12 small:pb-28">
         <div className="lush-fade-up max-w-3xl">
-          <p className="font-display text-[clamp(3.5rem,12vw,8.5rem)] leading-[0.88] tracking-[0.04em] text-[#F7F3EC] drop-shadow-[0_2px_24px_rgba(0,0,0,0.45)]">
-            LUSH
-          </p>
-          <p className="mt-1 font-display text-[clamp(1rem,2.4vw,1.75rem)] tracking-[0.42em] text-[#C4A574]">
-            ACCESSORIES
-          </p>
+          <div className="mb-6 small:mb-8">
+            <StoreLogo
+              size={168}
+              priority
+              className="h-[clamp(7.25rem,16vw,10.5rem)] w-[clamp(7.25rem,16vw,10.5rem)] shadow-[0_8px_40px_rgba(0,0,0,0.45)]"
+            />
+          </div>
           <h1 className="sr-only">Lush Accessories</h1>
-          <p className="mt-8 max-w-md font-display text-[clamp(1.35rem,2.5vw,2rem)] leading-snug text-[#F7F3EC]">
+          <p className="max-w-md font-display text-[clamp(1.35rem,2.5vw,2rem)] leading-snug text-[#F7F3EC]">
             Jewelry that finishes the look.
           </p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed tracking-wide text-[#E8E0D4]/80">

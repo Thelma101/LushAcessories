@@ -1,5 +1,5 @@
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
-import { IG_PRODUCT_SHOTS, IG_PROFILE } from "@lib/ig-assets"
+import { IG_PRODUCT_SHOTS, STORE_LOGO } from "@lib/ig-assets"
 import {
   INSTAGRAM_HANDLE,
   INSTAGRAM_URL,
@@ -71,7 +71,7 @@ export default function BrandSections() {
             <div className="flex items-center gap-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={IG_PROFILE}
+                src={STORE_LOGO}
                 alt="Lush Accessories"
                 className="h-12 w-12 rounded-full object-cover"
               />

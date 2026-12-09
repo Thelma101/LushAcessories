@@ -5,6 +5,7 @@ import { getLocale } from "@lib/data/locale-actions"
 import { listRegions } from "@lib/data/regions"
 import { StoreRegion } from "@medusajs/types"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
+import StoreLogo from "@modules/common/components/store-logo"
 import CartButton from "@modules/layout/components/cart-button"
 import Search from "@modules/layout/components/search"
 import SideMenu from "@modules/layout/components/side-menu"
@@ -36,10 +37,11 @@ export default async function Nav() {
 
           <LocalizedClientLink
             href="/"
-            className="font-display text-2xl tracking-[0.28em] text-[#1A1612] transition hover:text-[#C4A574]"
+            className="inline-flex items-center transition hover:opacity-90"
             data-testid="nav-store-link"
+            aria-label="Lush Accessories home"
           >
-            LUSH
+            <StoreLogo size={48} priority />
           </LocalizedClientLink>
 
           <div className="flex h-full flex-1 basis-0 items-center justify-end gap-5">

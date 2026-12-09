@@ -6,6 +6,7 @@ import useToggleState from "@lib/hooks/use-toggle-state"
 import { ArrowRightMini, XMark } from "@medusajs/icons"
 import { HttpTypes } from "@medusajs/types"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
+import StoreLogo from "@modules/common/components/store-logo"
 import { Text, clx } from "@modules/common/components/ui"
 import { Fragment } from "react"
 import CountrySelect from "../country-select"
@@ -79,9 +80,10 @@ const SideMenu = ({ regions, locales, currentLocale }: SideMenuProps) => {
                         <LocalizedClientLink
                           href="/"
                           onClick={close}
-                          className="font-display text-xl tracking-[0.26em] text-[#1A1612]"
+                          className="inline-flex items-center"
+                          aria-label="Lush Accessories home"
                         >
-                          LUSH
+                          <StoreLogo size={40} />
                         </LocalizedClientLink>
                         <button
                           data-testid="close-menu-button"
