@@ -170,14 +170,6 @@ export default async function Footer() {
                 <li>
                   <LocalizedClientLink
                     className="hover:text-ui-fg-base"
-                    href="/gift-cards"
-                  >
-                    Gift cards
-                  </LocalizedClientLink>
-                </li>
-                <li>
-                  <LocalizedClientLink
-                    className="hover:text-ui-fg-base"
                     href="/wishlist"
                   >
                     Wishlist

@@ -17,7 +17,6 @@ const SideMenuItems = {
   Shop: "/store",
   Wishlist: "/wishlist",
   "Size Guide": "/size-guide",
-  "Gift Cards": "/gift-cards",
   "Visit Store": "/store/visit",
   Contact: "/contact",
   Account: "/account",

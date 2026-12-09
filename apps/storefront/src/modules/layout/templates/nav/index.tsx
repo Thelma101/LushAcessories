@@ -32,12 +32,6 @@ export default async function Nav() {
             >
               Shop
             </LocalizedClientLink>
-            <LocalizedClientLink
-              href="/gift-cards"
-              className="hidden transition hover:text-[#C4A574] small:inline-flex"
-            >
-              Gifts
-            </LocalizedClientLink>
           </div>
 
           <LocalizedClientLink

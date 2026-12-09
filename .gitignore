@@ -59,5 +59,6 @@ Thumbs.db
 .env*.local
 **/.env.bak*
 **/*.tsbuildinfo
+render-*.env
 
 .neon
