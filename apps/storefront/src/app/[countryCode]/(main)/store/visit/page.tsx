@@ -1,6 +1,5 @@
 import { Metadata } from "next"
 import {
-  BUSINESS_NUMBER,
   STORE_ADDRESS,
   WHATSAPP_URL,
 } from "@lib/util/site"
@@ -21,11 +20,6 @@ export default function VisitStorePage() {
       <h1 className="mt-2 font-display text-4xl text-[#1A1612]">
         Visit Lush Accessories
       </h1>
-      <p className="mt-3 max-w-xl text-[#1A1612]/65">
-        Come try pieces in person. Same collection you see on Instagram — with
-        styling help on the floor. {BUSINESS_NUMBER}.
-      </p>
-
       <div className="mt-12 grid gap-8 small:grid-cols-2">
         <div className="border border-[#1A1612]/10 bg-white/50 p-8">
           <h2 className="font-display text-2xl">Address</h2>
