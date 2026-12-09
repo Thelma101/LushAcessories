@@ -5,7 +5,7 @@ import {
   INSTAGRAM_URL,
   STORE_ADDRESS,
   WHATSAPP_URL,
-} from "@lib/util/site"
+} from "@lib/brand-public"
 
 export default function BrandSections() {
   return (
