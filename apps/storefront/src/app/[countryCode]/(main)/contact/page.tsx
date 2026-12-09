@@ -1,13 +1,12 @@
 import { Metadata } from "next"
 
 import {
-  CAC_NUMBER,
-  INSTAGRAM_HANDLE,
+  BUSINESS_NUMBER,
   INSTAGRAM_URL,
   STORE_ADDRESS,
-  STORE_NAME,
   WHATSAPP_URL,
 } from "@lib/brand-public"
+import { INSTAGRAM_HANDLE, STORE_NAME } from "@lib/util/site"
 import { PolicyPage } from "@modules/policies/templates"
 
 export const dynamic = "force-static"
@@ -53,7 +52,7 @@ export default function ContactPage() {
           <strong>Store Address:</strong> {STORE_ADDRESS}
         </p>
         <p>
-          <strong>Business Registration:</strong> {CAC_NUMBER}
+          <strong>Business Registration:</strong> {BUSINESS_NUMBER}
         </p>
       </div>
     </PolicyPage>
