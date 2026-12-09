@@ -1,7 +1,8 @@
 "use client"
 
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
-import { IG_HERO } from "@lib/ig-assets"
+
+const HERO_IMAGE = "/brand/hero-banner.jpg"
 
 const Hero = () => {
   return (
@@ -9,7 +10,7 @@ const Hero = () => {
       <div
         className="absolute inset-0 scale-105 bg-cover bg-center transition-transform duration-[8s] ease-out will-change-transform"
         style={{
-          backgroundImage: `url('${IG_HERO}')`,
+          backgroundImage: `url('${HERO_IMAGE}')`,
           animation: "lush-kenburns 18s ease-out forwards",
         }}
         aria-hidden
