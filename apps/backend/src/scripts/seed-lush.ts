@@ -295,7 +295,7 @@ export default async function seedLush({ container }: ExecArgs) {
             "pp_whatsapp_whatsapp",
           ],
           metadata: {
-            whatsapp_url: "https://wa.me/message/65E6TRAWCOOKC1",
+            whatsapp_url: "https://wa.me/2348134868503",
             walk_in_address: "13, Oyatogun",
             bank_transfer_note:
               "Transfer to the account details shared after order confirmation.",

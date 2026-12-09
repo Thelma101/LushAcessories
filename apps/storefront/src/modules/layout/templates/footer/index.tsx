@@ -190,7 +190,7 @@ export default async function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://wa.me/message/65E6TRAWCOOKC1"
+                    href="https://wa.me/2348134868503"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:text-ui-fg-base"

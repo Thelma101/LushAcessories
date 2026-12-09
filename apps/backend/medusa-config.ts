@@ -80,7 +80,7 @@ module.exports = defineConfig({
             options: {
               whatsapp_url:
                 process.env.WHATSAPP_URL ||
-                "https://wa.me/message/65E6TRAWCOOKC1",
+                "https://wa.me/2348134868503",
             },
           },
         ],

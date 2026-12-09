@@ -8,7 +8,7 @@ export const BUSINESS_NUMBER = "BN 3285562"
 
 export const WHATSAPP_URL =
   process.env.NEXT_PUBLIC_WHATSAPP_URL ||
-  "https://wa.me/message/65E6TRAWCOOKC1"
+  "https://wa.me/2348134868503"
 
 export const INSTAGRAM_URL =
   process.env.NEXT_PUBLIC_INSTAGRAM_URL ||

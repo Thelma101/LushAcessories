@@ -299,7 +299,7 @@ export class WhatsappPaymentService extends LushManualPaymentService {
         ...base.data,
         whatsapp_url:
           (this.options?.whatsapp_url as string) ||
-          "https://wa.me/message/65E6TRAWCOOKC1",
+          "https://wa.me/2348134868503",
         message:
           "After placing your order, chat us on WhatsApp to confirm payment and delivery.",
       },

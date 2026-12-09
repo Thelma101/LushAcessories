@@ -121,7 +121,7 @@ export default async function initial_data_seed({
           ],
           metadata: {
             ...DEFAULT_REGION_STORE_POLICIES,
-            whatsapp_url: "https://wa.me/message/65E6TRAWCOOKC1",
+            whatsapp_url: "https://wa.me/2348134868503",
             walk_in_address: "13, Oyatogun",
             bank_transfer_note:
               "Transfer to the account details shared after order confirmation. Orders ship after payment verification.",
