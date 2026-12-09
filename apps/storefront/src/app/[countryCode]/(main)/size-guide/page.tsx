@@ -19,7 +19,7 @@ export default function SizeGuidePage() {
       <h1 className="mt-2 font-display text-4xl text-[#1A1612]">Size guide</h1>
       <p className="mt-3 max-w-2xl text-[#1A1612]/65">
         Most Lush pieces are one-size or adjustable. For rings, use the chart
-        below — or visit 13, Oyatogun to try before you buy.
+        below.
       </p>
 
       <div className="mt-12 overflow-x-auto border border-[#1A1612]/10">

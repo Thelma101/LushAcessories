@@ -114,53 +114,6 @@ export default function BrandSections() {
         </div>
       </section>
 
-      <section className="border-t border-[#1A1612]/08 py-20 small:py-28">
-        <div className="content-container grid gap-10 small:grid-cols-2 small:items-center">
-          <div>
-            <p className="text-[10px] uppercase tracking-[0.28em] text-[#C4A574]">
-              Walk-in
-            </p>
-            <h2 className="mt-3 font-display text-3xl text-[#1A1612] small:text-5xl">
-              Ogba atelier
-            </h2>
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-[#1A1612]/62">
-              Try pieces in person, get styled on the floor, or collect an
-              online order.
-            </p>
-            <p className="mt-6 font-display text-xl text-[#1A1612]">
-              {STORE_ADDRESS}
-            </p>
-            <p className="mt-2 text-sm text-[#1A1612]/5">
-              Mon–Sat · 10:00 – 18:00
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <LocalizedClientLink
-                href="/store/visit"
-                className="bg-[#1A1612] px-7 py-3.5 text-[11px] uppercase tracking-[0.22em] text-[#F7F3EC] transition hover:bg-[#C4A574] hover:text-[#0F0E0C]"
-              >
-                Directions
-              </LocalizedClientLink>
-              <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="border border-[#1A1612]/2 px-7 py-3.5 text-[11px] uppercase tracking-[0.22em] text-[#1A1612] transition hover:border-[#C4A574] hover:text-[#C4A574]"
-              >
-                Message us
-              </a>
-            </div>
-          </div>
-          <div className="relative aspect-[5/4] overflow-hidden bg-[#e8dfd0]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={IG_PRODUCT_SHOTS[4].src}
-              alt="Lush gift set"
-              className="h-full w-full object-cover"
-            />
-          </div>
-        </div>
-      </section>
-
       <section className="border-t border-[#1A1612]/08 bg-[#efe8dc] py-16">
         <div className="content-container grid gap-8 text-center small:grid-cols-3 small:text-left">
           <div>
@@ -172,13 +125,13 @@ export default function BrandSections() {
           <div>
             <p className="font-display text-2xl text-[#1A1612]">Nigeria only</p>
             <p className="mt-2 text-sm text-[#1A1612]/55">
-              Lagos delivery, nationwide express, and free Ogba pickup.
+              Fast Lagos delivery and nationwide express shipping.
             </p>
           </div>
           <div>
             <p className="font-display text-2xl text-[#1A1612]">Gift ready</p>
             <p className="mt-2 text-sm text-[#1A1612]/55">
-              Sets and gift cards for birthdays, thank-yous, and just because.
+              Curated sets for birthdays, thank-yous, and just because.
             </p>
           </div>
         </div>

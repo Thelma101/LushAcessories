@@ -38,7 +38,7 @@ const Hero = () => {
           </p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed tracking-wide text-[#E8E0D4]/80">
             Unisex fashion accessories and gifts, crafted for presence —
-            online across Nigeria, or in-store in Ogba.
+            delivered across Nigeria.
           </p>
           <div className="mt-10">
             <LocalizedClientLink

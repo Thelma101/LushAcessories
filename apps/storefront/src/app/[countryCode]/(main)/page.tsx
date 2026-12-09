@@ -22,7 +22,7 @@ export async function generateMetadata(props: {
   return {
     title: "Lush Accessories | Unisex Jewelry & Gifts",
     description:
-      "Shop unisex fashion accessories and gift pieces online across Nigeria, or visit 13, Oyatogun.",
+      "Shop unisex fashion accessories and gift pieces online across Nigeria.",
     alternates: {
       canonical: `${origin}/${countryCode}`,
       languages: {

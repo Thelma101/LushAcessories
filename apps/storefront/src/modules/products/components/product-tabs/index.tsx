@@ -81,7 +81,6 @@ const ShippingInfoTab = () => {
         </p>
         <p className="mt-1">
           Lagos metro in 2–4 business days. Nationwide express available.
-          Free pickup at 13, Oyatogun Street, Ogba.
         </p>
       </div>
       <div>

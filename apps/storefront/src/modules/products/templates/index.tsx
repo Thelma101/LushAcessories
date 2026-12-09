@@ -72,7 +72,7 @@ const ProductTemplate: React.FC<ProductTemplateProps> = ({
           <ProductTabs product={product} />
           <div className="border-t border-[#1A1612]/1 pt-6 text-sm text-[#1A1612]/55">
             <p>Paystack · Bank transfer · Pay on delivery · WhatsApp assist</p>
-            <p className="mt-2">Ships Nigeria-wide · Free pickup in Ogba</p>
+            <p className="mt-2">Ships Nigeria-wide</p>
           </div>
         </div>
       </div>

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Lush Accessories",
   },
   description:
-    "Unisex fashion accessories and gift shop in Nigeria. Shop online or visit 13, Oyatogun.",
+    "Unisex fashion accessories and gift shop in Nigeria. Shop online with nationwide delivery.",
 }
 
 export default function RootLayout(props: { children: React.ReactNode }) {

@@ -25,8 +25,8 @@ export default async function Footer() {
               Lush Accessories
             </LocalizedClientLink>
             <p className="mt-3 max-w-xs text-sm text-[#1A1612]/65">
-              Unisex fashion accessories &amp; gifts. Walk-in at 13, Oyatogun
-              Street, Ogba, Lagos. Nigeria only. BN 3285562.
+              Unisex fashion accessories &amp; gifts. Delivered across Nigeria.
+              BN 3285562.
             </p>
           </div>
           <div className="text-small-regular gap-10 md:gap-x-16 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4">
@@ -178,16 +178,8 @@ export default async function Footer() {
               </ul>
             </div>
             <div className="flex flex-col gap-y-2">
-              <span className="txt-small-plus txt-ui-fg-base">Visit &amp; follow</span>
+              <span className="txt-small-plus txt-ui-fg-base">Follow</span>
               <ul className="grid grid-cols-1 gap-y-2 text-ui-fg-subtle txt-small">
-                <li>
-                  <LocalizedClientLink
-                    className="hover:text-ui-fg-base"
-                    href="/store/visit"
-                  >
-                    Walk-in shop
-                  </LocalizedClientLink>
-                </li>
                 <li>
                   <a
                     href="https://wa.me/2348134868503"
