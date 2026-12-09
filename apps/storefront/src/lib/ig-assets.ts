@@ -14,3 +14,5 @@ export const IG_PRODUCT_SHOTS = [
 export const IG_HERO = "/products/ig-05.jpg"
 export const IG_PROFILE = "/brand/profile.jpg"
 export const IG_CAC = "/brand/cac-certificate.jpg"
+/** Official circular brand mark. */
+export const STORE_LOGO = "/brand/logo.jpg"

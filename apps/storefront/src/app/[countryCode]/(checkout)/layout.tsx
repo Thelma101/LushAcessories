@@ -1,4 +1,5 @@
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
+import StoreLogo from "@modules/common/components/store-logo"
 import ChevronDown from "@modules/common/icons/chevron-down"
 
 export default function CheckoutLayout({
@@ -21,10 +22,11 @@ export default function CheckoutLayout({
           </LocalizedClientLink>
           <LocalizedClientLink
             href="/"
-            className="font-display text-xl tracking-[0.28em] text-[#1A1612] transition hover:text-[#C4A574]"
+            className="inline-flex items-center transition hover:opacity-90"
             data-testid="store-link"
+            aria-label="Lush Accessories home"
           >
-            LUSH
+            <StoreLogo size={40} />
           </LocalizedClientLink>
           <div className="flex-1 basis-0" />
         </nav>

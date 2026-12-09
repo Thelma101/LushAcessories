@@ -26,6 +26,10 @@ export const metadata: Metadata = {
   },
   description:
     "Unisex fashion accessories and gift shop in Nigeria. Shop online with nationwide delivery.",
+  icons: {
+    icon: [{ url: "/favicon.ico" }, { url: "/brand/logo.jpg", type: "image/jpeg" }],
+    apple: [{ url: "/brand/apple-touch-icon.png" }],
+  },
 }
 
 export default function RootLayout(props: { children: React.ReactNode }) {

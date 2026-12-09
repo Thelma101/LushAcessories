@@ -3,6 +3,7 @@ import { listCollections } from "@lib/data/collections";
 import { Text, clx } from "@modules/common/components/ui";
 
 import LocalizedClientLink from "@modules/common/components/localized-client-link";
+import StoreLogo from "@modules/common/components/store-logo";
 
 export default async function Footer() {
   const [{ collections }, productCategories] = await Promise.all([
@@ -20,9 +21,13 @@ export default async function Footer() {
           <div>
             <LocalizedClientLink
               href="/"
-              className="font-display text-2xl tracking-[0.18em] text-[#1A1612] uppercase"
+              className="inline-flex items-center gap-3"
+              aria-label="Lush Accessories home"
             >
-              Lush Accessories
+              <StoreLogo size={56} />
+              <span className="font-display text-xl tracking-[0.12em] text-[#1A1612] uppercase">
+                Lush Accessories
+              </span>
             </LocalizedClientLink>
             <p className="mt-3 max-w-xs text-sm text-[#1A1612]/65">
               Unisex fashion accessories &amp; gifts. Delivered across Nigeria.
